@@ -25,3 +25,4 @@ featuring smooth animations, it's ideal for fashion retailers, footwear startups
 ---
 
 ## 📸 Preview
+<img width="1920" height="927" alt="Image" src="https://github.com/user-attachments/assets/dc1a7e0e-a6fb-4165-9449-68e1d24ab503" />
